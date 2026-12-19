@@ -1,6 +1,16 @@
 {
   "owner": "misospace",
   "repo": "pr-reviewer-action",
-  "version": "",
-  "url": "https://github.com/misospace/pr-reviewer-action"
+  "version": "v4.0.0",
+  "commit_sha": "88d6d5dbae3f40e3cd998b7e6bfcc59c5a4fe3ef",
+  "url": "https://github.com/misospace/pr-reviewer-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/misospace/pr-reviewer-action/v4.0.0/sha256-15ce9d0b5e51bab7188729bcce72b1f78692643ec6ff6ee792dbfcb4fc754e60.tar.gz",
+    "sha256": "15ce9d0b5e51bab7188729bcce72b1f78692643ec6ff6ee792dbfcb4fc754e60",
+    "size_bytes": 473537
+  }
 }
