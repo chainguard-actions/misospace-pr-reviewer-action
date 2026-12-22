@@ -49,6 +49,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.8.0 | [`v3.8.0`](https://github.com/chainguard-actions/misospace-pr-reviewer-action/tree/v3.8.0) | [`0a2d273`](https://github.com/misospace/pr-reviewer-action/commit/0a2d2732f7358e509e6a85e11160eb25cc5b1b80) | [`HARDENING.md`](https://github.com/chainguard-actions/misospace-pr-reviewer-action/blob/v3.8.0/HARDENING.md) |
 | v3.9.0 | [`v3.9.0`](https://github.com/chainguard-actions/misospace-pr-reviewer-action/tree/v3.9.0) | [`25dae60`](https://github.com/misospace/pr-reviewer-action/commit/25dae600b49c50c18d9b05cc8812943a1f5412ec) | [`HARDENING.md`](https://github.com/chainguard-actions/misospace-pr-reviewer-action/blob/v3.9.0/HARDENING.md) |
 | v4.0.0 | [`v4.0.0`](https://github.com/chainguard-actions/misospace-pr-reviewer-action/tree/v4.0.0) | [`88d6d5d`](https://github.com/misospace/pr-reviewer-action/commit/88d6d5dbae3f40e3cd998b7e6bfcc59c5a4fe3ef) | [`HARDENING.md`](https://github.com/chainguard-actions/misospace-pr-reviewer-action/blob/v4.0.0/HARDENING.md) |
+| v4.0.1 | [`v4.0.1`](https://github.com/chainguard-actions/misospace-pr-reviewer-action/tree/v4.0.1) | [`c9f4c6b`](https://github.com/misospace/pr-reviewer-action/commit/c9f4c6b32eed0f27508265eb4533bf3484bec2b0) | [`HARDENING.md`](https://github.com/chainguard-actions/misospace-pr-reviewer-action/blob/v4.0.1/HARDENING.md) |
 
 ## Privacy
 
