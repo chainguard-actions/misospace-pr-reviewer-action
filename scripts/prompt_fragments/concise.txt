@@ -1,0 +1,1 @@
+Keep the summary short. Target under 300 words; never pad it or restate the diff. Explain the decisive evidence once. Leave individual minor and info findings in the findings array, with concise explanations. Brevity must not hide a material defect, a merge-critical unknown, or a relevant prior finding recheck. Include useful advisory limitations in the summary.
